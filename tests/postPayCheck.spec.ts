@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-test("Check Post Pay", async ({ page }) => {
+test("Check Post Pay git changes done", async ({ page }) => {
   await page.goto("https://my426318.s4hana.cloud.sap/ui#Customer-postPayment");
 
   await page.locator('//input[@placeholder="Email, User ID or Login Name"]').fill("babu.manickam@qeagle.com");
